@@ -2,7 +2,7 @@
 layout: default
 title: Verify SDKs
 permalink: /instruct/verify-sdks/
-hashseal: "blake3:9464b41d16f3989794c372adda17013c67899492454efeec4497a8b2a7bbd627"
+hashseal: "blake3:5e9b9975cfcd331fe06238a14bf9c51a90745789363152b263ba0f6c66943d97"
 ---
 
 # Verify SDKs (Tier-1, zero-dep)
@@ -21,7 +21,3 @@ Shared frozen vectors:
 - `verify/vectors/instruct-v2.json` (19 cases)
 - `verify/vectors/signing-v2.json` (5 cases)
 - `verify/vectors/tree-v1.json` (12 cases)
-
-```text
-Copyright (c) 2026 Nathan A. Chadwick
-```

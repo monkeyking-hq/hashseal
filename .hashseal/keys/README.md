@@ -48,7 +48,3 @@ Paths below are relative to the monorepo root unless noted.
    ```bash
    hashseal seal --instruct --sign --signing-key build-bot@hashseal.ai
    ```
-
-```text
-Copyright (c) 2026 MonkeyKing.dev
-```

@@ -1,5 +1,5 @@
 ---
-hashseal: "blake3:f46575fb7e190f82181a521fe9587d0baa261bb927866edc37ce5df5d3db7f49"
+hashseal: "blake3:a4a15f314ef14542f4f40f483043e53eb24fb6077e9fd810ce6bed28343ae7ed"
 ---
 # Installing HashSeal binaries
 
@@ -49,7 +49,3 @@ cargo install --path rust/hashseal-check --locked
 | `HASHSEAL_CHECK_BIN` | Optional override for `hashseal-check` |
 
 CI release workflow: [`.gitea/workflows/release-binaries.yml`](../.gitea/workflows/release-binaries.yml).
-
-```text
-Copyright (c) 2026 Nathan A. Chadwick
-```

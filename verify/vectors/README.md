@@ -1,5 +1,5 @@
 ---
-hashseal: "blake3:dc12eada2f150d43abcd1b463fc9c176e092344e8bf8de721598150e7f97ab2d"
+hashseal: "blake3:a0a067ff17a927f1b25a2d704dbac76d7d65a7e811599201594aea523fe38e05"
 ---
 # Official HashSeal test vectors
 
@@ -116,7 +116,3 @@ All Tier-1 SDKs pass **19** cases from `instruct-v2.json`, **5** cases from `sig
 - GPG signing of ledger
 - Remote/HTTP fetch of ledger
 - Third-party integrity product formats
-
-```text
-Copyright (c) 2026 MonkeyKing.dev
-```

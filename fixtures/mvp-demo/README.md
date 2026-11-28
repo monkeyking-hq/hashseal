@@ -1,5 +1,5 @@
 ---
-hashseal: "blake3:650e113b958d57b6ad1452131b47062d5a6778f7f660addf063baf1e2da4c014"
+hashseal: "blake3:961ee75317e4d902b20e1265e5ee0b52a1589524a2d181d556d2a0214acca4c9"
 ---
 # HashSeal MVP demo fixture
 
@@ -53,8 +53,4 @@ hashseal check --require-signature --root fixtures/mvp-demo
 
 ```bash
 ./target/release/hashseal clean --root fixtures/mvp-demo
-```
-
-```text
-Copyright (c) 2026 MonkeyKing.dev
 ```

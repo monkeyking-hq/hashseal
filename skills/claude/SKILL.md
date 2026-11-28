@@ -3,7 +3,7 @@ name: hashseal-respect-seals
 description: >-
   HashSeal skill for Claude: treat sealed instruct files as authoritative,
   never overwrite human-signed seals, re-seal unsigned edits, list every check failure.
-hashseal: "blake3:8a38f930f2e5fd583cb3bc459f059e318692a654cf133fbe2b5db53be7f0648a"
+hashseal: "blake3:e6c7990ea155d60be7e6050788df687f8234fa1a732385ab1af87593022204a1"
 ---
 
 # HashSeal — respect sealed instructions (Claude)
@@ -32,7 +32,3 @@ hashseal-check --root .
 ```
 
 Resolve binaries via `PATH` or `HASHSEAL_BIN` / `HASHSEAL_CHECK_BIN`.
-
-```text
-Copyright (c) 2026 MonkeyKing.dev
-```

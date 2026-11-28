@@ -1,5 +1,5 @@
 ---
-hashseal: "blake3:668becd498e30c4c9f87e73c302385557e00f2de9da87b61960ae9749fa1b222"
+hashseal: "blake3:08253270b73953dde56a35a2a79096b4366aa3bac0f0632aee659f3765f944c5"
 ---
 # HashSeal CLI reference
 
@@ -75,8 +75,4 @@ hashseal verify [--root DIR] [--bundle DIR] [--ledger PATH] [--require-signature
 ```bash
 hashseal unseal --instruct [--gitignore] [--root DIR] [PATH...]
 hashseal clean [--root DIR]
-```
-
-```text
-Copyright (c) 2026 Nathan A. Chadwick
 ```

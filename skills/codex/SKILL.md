@@ -3,7 +3,7 @@ name: hashseal-respect-seals
 description: >-
   HashSeal skill for Codex: sealed instruct files are authoritative; never
   overwrite human-signed seals; re-seal unsigned edits; name every verify failure path.
-hashseal: "blake3:98ef6fa2b75c694afff4b2ee365f1c57455ad2ddd99417f5e1f71b06f8daf2f0"
+hashseal: "blake3:074e0abc05c4293c472dc1e81b671429864151540b79551d46dd9210d9ee63ec"
 ---
 
 # HashSeal — respect sealed instructions (Codex)
@@ -29,7 +29,3 @@ hashseal-check --root .
 ```
 
 `PATH` or `HASHSEAL_BIN` / `HASHSEAL_CHECK_BIN`.
-
-```text
-Copyright (c) 2026 MonkeyKing.dev
-```

@@ -1,5 +1,5 @@
 ---
-hashseal: "blake3:7158998d4c60665595e31b2a02e42618f06d64193f638c1788284ecf9d9b6083"
+hashseal: "blake3:a33752403dfeb5dcf584445a0022e6c08881888ff2ee1fc713d2a983467deb27"
 ---
 # HashSeal skill — Grok
 
@@ -16,7 +16,3 @@ Teaches agents to:
 - List every non-OK path with digests on failure
 
 See also monorepo [`skills/README.md`](../README.md).
-
-```text
-Copyright (c) 2026 MonkeyKing.dev
-```

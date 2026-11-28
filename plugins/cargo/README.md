@@ -1,5 +1,5 @@
 ---
-hashseal: "blake3:eae08716d223d312839ac227a7be00be7ea64fc68b2c5499eec306252f304c8d"
+hashseal: "blake3:34c2d4e254d976e8a8a64dbdf448f87390c770e5158bb486aa47c3f0b811eee7"
 ---
 # hashseal cargo integration
 
@@ -77,7 +77,3 @@ fn main() {
 - Full CLI: `hashseal` (seal, sign, bundle).
 - Tiny verify: `hashseal-check` (blake3 path only — see root `AGENTS.md`).
 - Do not publish a separate cargo plugin crate from agent builds unless requested.
-
-```text
-Copyright (c) 2026 MonkeyKing.dev
-```

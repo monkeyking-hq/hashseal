@@ -23,7 +23,3 @@ hashseal-check --root .
 - Website: <https://hashseal.ai>
 - Repository: <https://github.com/monkeyking-hq/hashseal>
 - License: MIT
-
-```text
-Copyright (c) 2026 Nathan A. Chadwick
-```

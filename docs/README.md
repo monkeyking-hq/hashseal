@@ -53,7 +53,3 @@ Or open the Markdown as source and rely on GitHub’s Pages build after push.
 ## Private files
 
 Strategic agent planning lives under **`.hashseal-local/planning/`** (gitignored), not in this tree.
-
-```text
-Copyright (c) 2026 Nathan A. Chadwick
-```

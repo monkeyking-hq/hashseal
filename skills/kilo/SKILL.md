@@ -3,7 +3,7 @@ name: hashseal-respect-seals
 description: >-
   HashSeal skill for Kilo: sealed instruct files are law; never overwrite
   human-signed seals; re-seal unsigned edits; enumerate every check failure.
-hashseal: "blake3:46aa16e70b53fe83f6f08ee3878052fbbddb262d947decd5619dbb07249d1bda"
+hashseal: "blake3:f3bccdfad3cb5ecb676fc36b9ee2c2d8a996a2e0730f7c92d55745f9e35b024b"
 ---
 
 # HashSeal — respect sealed instructions (Kilo)
@@ -26,8 +26,4 @@ hashseal init --git-hooks --lock
 hashseal seal --instruct --root .
 hashseal check --root .
 hashseal-check --root .
-```
-
-```text
-Copyright (c) 2026 MonkeyKing.dev
 ```

@@ -1,5 +1,5 @@
 ---
-hashseal: "blake3:4801ebf012c56db67cb9a44263a036860f39a5d7d152639074e4158a7b59cd75"
+hashseal: "blake3:a85a0c21cfd302ad83965a412dd0cedcd2c489bc58db24eefded1e63aa870315"
 ---
 # hashseal-verify (Go)
 
@@ -25,7 +25,3 @@ tv := hashseal.VerifyTreeInMemory(map[string]string{"src/a.txt": "hello\n"}, []h
 ```
 
 Tree vectors: `go test .` runs `TestOfficialTreeVectors` against `../vectors/tree-v1.json`.
-
-```text
-Copyright (c) 2026 MonkeyKing.dev
-```

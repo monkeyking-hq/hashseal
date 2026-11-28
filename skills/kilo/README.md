@@ -1,10 +1,6 @@
 ---
-hashseal: "blake3:2105d9bbf27370ae46c2626cae8828142b65e84812d7bf227617007c14ad257f"
+hashseal: "blake3:d46f59295ae78c6a75fe5188b931c47b8b520199c73c966f1222ae61c231a42a"
 ---
 # HashSeal skill — Kilo
 
 See [`SKILL.md`](./SKILL.md). Includes a short note for PR/review loops that touch sealed instruct files.
-
-```text
-Copyright (c) 2026 MonkeyKing.dev
-```
