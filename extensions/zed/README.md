@@ -1,5 +1,5 @@
 ---
-hashseal: "blake3:f5fcdad6db198027c348804736917c187abd99e625f90fd0b33d218f34d52f26"
+hashseal: "blake3:a217dc00ca2a186f099330c15eef4bb2e8d56df28d42d07e37d53ba818ed3d81"
 ---
 # HashSeal for Zed
 
@@ -60,7 +60,3 @@ On verify failure, HashSeal lists **every** non-OK path with status and digests.
 - This folder is a **stub**: no native Zed extension crate yet — tasks + docs only.
 - WASM / in-editor panel is deferred; shell out to CLI.
 - Not published to any extension registry from agent builds unless requested.
-
-```text
-Copyright (c) 2026 MonkeyKing.dev
-```

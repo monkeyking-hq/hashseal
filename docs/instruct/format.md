@@ -2,7 +2,7 @@
 layout: default
 title: Instruct seal format
 permalink: /instruct/format/
-hashseal: "blake3:04c917bd84ab76dc80efef5b723abc8f8d2d2fbaba21ccbe18487fa293841cce"
+hashseal: "blake3:551aef3c6cc651b901990cf93bc9e793939cb39eb1e8bda34f7bfdf94e20e4cf"
 ---
 
 # Instruct seal format (`instruct-v2`)
@@ -42,7 +42,3 @@ By default (`unicode_policy: "fail"`), `seal` and `check` reject Unicode Tag (`U
 ## Vectors
 
 Official cases: [`verify/vectors/instruct-v2.json`](../../verify/vectors/instruct-v2.json) (19 cases).
-
-```text
-Copyright (c) 2026 Nathan A. Chadwick
-```

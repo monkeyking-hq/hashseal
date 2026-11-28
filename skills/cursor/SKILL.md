@@ -3,7 +3,7 @@ name: hashseal-respect-seals
 description: >-
   HashSeal skill for Cursor: respect sealed AGENTS/rules files, never overwrite
   human-signed seals, re-seal unsigned edits, report full MISMATCH lists.
-hashseal: "blake3:4f2563b552fbc9d855ae03889c256a39893e407ee2aa3d72ae11f0bea5920286"
+hashseal: "blake3:81edb33b45e8668d0bd0682c938b771ebdb221871a0189dcec857ca24789eaa4"
 ---
 
 # HashSeal — respect sealed instructions (Cursor)
@@ -29,8 +29,4 @@ hashseal seal --instruct --root .
 hashseal check --root .
 hashseal check --diff origin/main --require-signature
 hashseal-check --root .
-```
-
-```text
-Copyright (c) 2026 MonkeyKing.dev
 ```

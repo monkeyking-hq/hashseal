@@ -1,5 +1,5 @@
 ---
-hashseal: "blake3:559bf05ca47677b4eb4d8a0550abf5a5f907b51f84036c8b4c12b867bed86ee6"
+hashseal: "blake3:ff00ff84baa5de7ac360f5f46eea0151ec7a8452ee08e65834e9991b0142777c"
 ---
 # Signing on top of sealing (`signing-v2`)
 
@@ -38,7 +38,3 @@ hashseal check --diff origin/main --require-signature
 ```
 
 {% include demo.html name="ssh-signing" alt="HashSeal SSH signing and cross-file replay protection demo" %}
-
-```text
-Copyright (c) 2026 Nathan A. Chadwick
-```

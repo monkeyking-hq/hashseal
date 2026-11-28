@@ -1,5 +1,5 @@
 ---
-hashseal: "blake3:b67e1ad0e4fd001b33faa5eacea9492a879217b5ee6d1437153211eb4cd9b81c"
+hashseal: "blake3:23614a20ce164b14bb6460946d5ac0d574d34a267406e0858685f1c3026f4fc9"
 ---
 # HashSeal for VS Code
 
@@ -23,7 +23,3 @@ VS Code extension (`v0.6.1`) providing inline diagnostics, status bar indicator,
 | `hashseal.preferCheckBinary` | `false` | Prefer plain-text `hashseal-check` over JSON diagnostics |
 | `hashseal.checkOnSave` | `true` | Automatically check candidate files on save |
 | `hashseal.requireSignature` | `false` | Pass `--require-signature` during checks |
-
-```text
-Copyright (c) 2026 MonkeyKing.dev
-```

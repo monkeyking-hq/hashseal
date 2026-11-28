@@ -1,5 +1,5 @@
 ---
-hashseal: "blake3:ae31d7dd7ff065b6365bb0eb1c0d6dc2bc7e4d53eee51bfe68f559a4c78b928c"
+hashseal: "blake3:3c8a3bdce131e3d4924e7ee6125d072c39cd3d5ba192860f27643ef0794f3e8a"
 ---
 # HashSeal for Antigravity
 
@@ -65,7 +65,3 @@ Copy [`hashseal.antigravity.json`](./hashseal.antigravity.json) into the project
 
 - **Stub only** — no proprietary Antigravity SDK packaging here.
 - Same independence rules as the rest of HashSeal: product voice is HashSeal; no third-party integrity product copy.
-
-```text
-Copyright (c) 2026 MonkeyKing.dev
-```

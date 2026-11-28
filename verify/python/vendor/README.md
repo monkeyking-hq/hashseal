@@ -11,7 +11,3 @@ Pure-Python port of the official **BLAKE3 reference implementation**
 - Hash mode only (no keyed / KDF helpers needed by HashSeal verify)
 
 **No pip packages.** Do not add `requirements.txt` runtime deps under `verify/python/`.
-
-```text
-Copyright (c) 2026 MonkeyKing.dev (this README only)
-```

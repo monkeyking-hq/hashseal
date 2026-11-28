@@ -1,5 +1,5 @@
 ---
-hashseal: "blake3:d3b7fc28ae4be21fe7b9132ca572ba6ea9f6f0242b845c8a95cc8bd245fa1234"
+hashseal: "blake3:5def1dfa8ce6ce619b2539936c938ca97183b42395d6065be2b0c3f3ed8e56ba"
 ---
 # hashseal-verify (Python)
 
@@ -80,7 +80,3 @@ Uses frozen vectors at `../vectors/instruct-v2.json`, `../vectors/signing-v2.jso
 
 `vendor/blake3.py` is a pure-Python port of the official BLAKE3 reference implementation
 (CC0 / Apache-2.0 dual). No `pip install` required.
-
-```text
-Copyright (c) 2026 MonkeyKing.dev
-```

@@ -1,10 +1,6 @@
 ---
-hashseal: "blake3:493e92cdca6b22051757d6a7c171ca751b7c96272bae7fd3a84ea6405f8b6bda"
+hashseal: "blake3:8b73b146db453cdcbf7042cbb5389bddb0b788d6e98aebb8fb8bfa6846e1fa46"
 ---
 # HashSeal skill — Cursor
 
 See [`SKILL.md`](./SKILL.md). Emphasizes not stripping seals when reformatting rules / `AGENTS.md`.
-
-```text
-Copyright (c) 2026 MonkeyKing.dev
-```

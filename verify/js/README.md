@@ -1,5 +1,5 @@
 ---
-hashseal: "blake3:d5bb1e48c096a689ece45da98c2feba3f70daefcf03d4ac88ff96f2f6ffb2d8b"
+hashseal: "blake3:9b73c0b33be45397dc8a3db5caca8ba5858d68f06fc7ac3047e2b58b095500ae"
 ---
 # @hashseal/verify (JavaScript)
 
@@ -69,7 +69,3 @@ Uses frozen vectors at `../vectors/instruct-v2.json`, `../vectors/signing-v2.jso
 ## Vendor
 
 `vendor/noble/` is a vendored subset of [noble-hashes](https://github.com/paulmillr/noble-hashes) (MIT) for pure-JS blake3. No `node_modules` required.
-
-```text
-Copyright (c) 2026 MonkeyKing.dev
-```

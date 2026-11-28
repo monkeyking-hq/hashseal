@@ -1,5 +1,5 @@
 ---
-hashseal: "blake3:239971296c13cf5f4f7be5797bc96db2c0ddf8dc638cd84cc77e9182a83b5f62"
+hashseal: "blake3:77d8bd2e58638cdc34c69b7246916f4f163d762802dd0b304c366d5eb7b9ef2a"
 ---
 # Optional native messaging host
 
@@ -32,7 +32,3 @@ Response:
 ```
 
 Not implemented in-repo — this folder is a **stub** so packaging can grow without redesign.
-
-```text
-Copyright (c) 2026 MonkeyKing.dev
-```

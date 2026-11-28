@@ -2,7 +2,7 @@
 layout: default
 title: Agent instruction file integrity seal
 permalink: /instruct/
-hashseal: "blake3:8e8ec11224e4fbb3022c8d49559b847516d3819c6bdb8bfe2b6c713c3e4b0887"
+hashseal: "blake3:c1c8545118d975c39846bfa40b3140e1fe549d2e45b00f2320c971ff1f7db97f"
 ---
 
 # Agent instruction file integrity seal (`instruct-v2`)
@@ -34,7 +34,3 @@ hashseal check --root . --require-signature
 | [Signing](../signing.md) | `signing-v2` (SSH `allowed_signers` + hardened GPG), `scope`, `--portable` |
 | [Verify SDKs](verify-sdks.md) | Tier-1 JS, Python, Go, WASM + frozen vectors |
 | [CLI](../cli.md) | `init`, `seal`, `check`, `verify`, `unseal`, `clean` |
-
-```text
-Copyright (c) 2026 Nathan A. Chadwick
-```

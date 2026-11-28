@@ -4,7 +4,7 @@ description: >-
   When working in a HashSeal-enabled repo, treat sealed instruct files as
   authoritative, never overwrite human-signed seals, re-seal unsigned edits,
   and surface every check failure path with digests.
-hashseal: "blake3:e540f170b6b5638ff3be5c8c4e5b23145d875525d0844bdb87eada5c77f4086a"
+hashseal: "blake3:21b34d701fab38cec57c18734adc94ed4942ab8ef5c100084b6ac70a9d690d84"
 ---
 
 # HashSeal — respect sealed instructions (Grok)
@@ -29,8 +29,4 @@ hashseal seal --instruct --root .
 hashseal check --root .
 hashseal check --diff origin/main --require-signature
 hashseal-check --root .
-```
-
-```text
-Copyright (c) 2026 MonkeyKing.dev
 ```

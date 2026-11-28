@@ -1,5 +1,5 @@
 ---
-hashseal: "blake3:b4c82d561f4e73615a4008002dc959825895f5a94ec39c05f8ceafa9674efd50"
+hashseal: "blake3:15d8bc62fecfb63c7837047e5a7298aee8640e90a1fcfbcd1d0b18a7c60547fa"
 ---
 # HashSeal skills packs
 
@@ -27,7 +27,7 @@ Each pack is a thin adapter of the same rules. Prefer the local pack that matche
 4. After intentional instruct edits: `hashseal seal --instruct --root <project>`.
 5. Before shipping: `hashseal check --root <project>` (or `hashseal-check`).
 6. Failures list **every** non-OK path with status and digests — fix all of them.
-7. Product name is **HashSeal**. Copyright footers may say MonkeyKing.dev only.
+7. Product name is **HashSeal**.
 
 ## CLI reminder
 
@@ -44,7 +44,3 @@ Binary resolution: `PATH` or `HASHSEAL_BIN` / `HASHSEAL_CHECK_BIN` (see [`docs/i
 ## Install into an agent
 
 Copy or symlink the relevant pack into the agent’s skill / rules directory (tool-specific). Content is Markdown; no runtime install required.
-
-```text
-Copyright (c) 2026 MonkeyKing.dev
-```

@@ -1,5 +1,5 @@
 ---
-hashseal: "blake3:a0b7777d34b3c5a412cd7c6179c0f7e25949b39264a2de11be24d91f644dfa50"
+hashseal: "blake3:9b57d3d0157291a9db8cd88d7aced00823ea3509807f61d42d96f3f11060e4fd"
 ---
 # HashSeal browser extension (Chrome MV3)
 
@@ -83,7 +83,3 @@ node -e "const a=require('./extensions/browser/lib/hashseal-verify.browser.js');
 ```
 
 Expected: `{ ok: true, status: 'valid', ... }`.
-
-```text
-Copyright (c) 2026 MonkeyKing.dev
-```

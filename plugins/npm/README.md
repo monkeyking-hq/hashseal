@@ -1,5 +1,5 @@
 ---
-hashseal: "blake3:593bc685e72cea09ac2f0110a39c3c4da5daf766303eee6ea3e00bfeb82f764d"
+hashseal: "blake3:495706d824305b97f2b22cb1a18cd1737e9f7f33473716ebd0e2310453edc2b0"
 ---
 # @hashseal/npm-plugin
 
@@ -62,7 +62,3 @@ if (r.status !== 0) {
 - **Zero npm runtime dependencies.**
 - Not published to the npm registry from overnight/agent builds unless you request it.
 - Verify UX (naming every bad file) comes from the CLI / core — this wrapper does not swallow output when using `stdio: 'inherit'`.
-
-```text
-Copyright (c) 2026 MonkeyKing.dev
-```
