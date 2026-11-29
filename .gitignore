@@ -83,3 +83,6 @@ docs/.jekyll-cache/
 docs/.jekyll-metadata/
 .bundle/
 vendor/bundle/
+
+# Browser extension packaged artifacts
+extensions/browser/dist/

@@ -45,7 +45,13 @@ jobs:
           cp LICENSE "$STAGE/" 2>/dev/null || true
           echo "HashSeal release binaries for x86_64-unknown-linux-gnu" > "$STAGE/README.txt"
           tar -C "$STAGE" -czf dist/hashseal-x86_64-unknown-linux-gnu.tar.gz .
-          (cd dist && sha256sum hashseal-x86_64-unknown-linux-gnu.tar.gz > SHA256SUMS)
+          if command -v node >/dev/null 2>&1; then
+            node extensions/browser/scripts/build.js
+            node extensions/browser/test/bundle-vectors.test.js
+            node extensions/browser/test/build-package.test.js
+            cp extensions/browser/dist/hashseal-browser-*.zip dist/
+          fi
+          (cd dist && sha256sum hashseal-x86_64-unknown-linux-gnu.tar.gz hashseal-browser-*.zip 2>/dev/null || sha256sum hashseal-x86_64-unknown-linux-gnu.tar.gz) > dist/SHA256SUMS
 
       - name: Upload artifact
         uses: actions/upload-artifact@v4
@@ -80,11 +86,16 @@ jobs:
 
           # Remove any pre-existing asset with the same name before uploading.
           ASSETS_JSON="$(curl -fsSL -H "$AUTH" "${API}/releases/${REL_ID}/assets")"
-          for ASSET_ID in $(printf '%s' "$ASSETS_JSON" | python3 -c 'import sys, json; names={"hashseal-x86_64-unknown-linux-gnu.tar.gz","SHA256SUMS"}; print("\n".join(str(a["id"]) for a in json.load(sys.stdin) if a.get("name") in names))'); do
+          UPLOAD_FILES=()
+          for P in dist/hashseal-x86_64-unknown-linux-gnu.tar.gz dist/hashseal-browser-*.zip dist/SHA256SUMS; do
+            [ -f "$P" ] && UPLOAD_FILES+=("$(basename "$P")")
+          done
+          NAMES_CSV=$(IFS=,; echo "${UPLOAD_FILES[*]}")
+          for ASSET_ID in $(printf '%s' "$ASSETS_JSON" | python3 -c 'import os, sys, json; names=set(os.environ["NAMES_CSV"].split(",")); print("\n".join(str(a["id"]) for a in json.load(sys.stdin) if a.get("name") in names))' NAMES_CSV="$NAMES_CSV"); do
             curl -fsSL -X DELETE -H "$AUTH" "${API}/releases/${REL_ID}/assets/${ASSET_ID}"
           done
 
-          for FILE in hashseal-x86_64-unknown-linux-gnu.tar.gz SHA256SUMS; do
+          for FILE in "${UPLOAD_FILES[@]}"; do
             curl -fsSL -X POST -H "$AUTH" \
               -F "attachment=@dist/${FILE}" \
               "${API}/releases/${REL_ID}/assets?name=${FILE}" >/dev/null

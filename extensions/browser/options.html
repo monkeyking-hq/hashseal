@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>HashSeal Options</title>
+    <link rel="stylesheet" href="options.css" />
+  </head>
+  <body>
+    <main class="container">
+      <header class="header">
+        <img src="icons/mark.svg" width="32" height="32" alt="" />
+        <div>
+          <h1>HashSeal Options</h1>
+          <p class="tagline">Local verification policy, trusted SSH signers, and custom Git hosts.</p>
+        </div>
+      </header>
+
+      <section class="card">
+        <h2>Verification Policy</h2>
+        <label class="toggle">
+          <input type="checkbox" id="opt-auto-verify" />
+          <span>Automatically verify sealed Markdown files on supported Git forges</span>
+        </label>
+
+        <div class="field">
+          <label for="opt-unicode">Unicode smuggling defense</label>
+          <select id="opt-unicode">
+            <option value="fail">Fail on invisible / BiDi / Tag characters (recommended)</option>
+            <option value="warn">Warn only</option>
+            <option value="off">Off</option>
+          </select>
+        </div>
+
+        <label class="toggle">
+          <input type="checkbox" id="opt-require-sig" />
+          <span>Require OpenSSH Ed25519 signature (<code>hashseal_sig</code>)</span>
+        </label>
+      </section>
+
+      <section class="card">
+        <h2>Trusted Signers (<code>allowed_signers</code>)</h2>
+        <p class="hint">
+          Paste lines from <code>.hashseal/allowed_signers</code>
+          (<code>principal ssh-ed25519 AAAA...</code>). Stored locally in your browser; never uploaded.
+        </p>
+        <textarea
+          id="opt-allowed-signers"
+          rows="6"
+          spellcheck="false"
+          placeholder="nate@hashseal.ai ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAI..."
+        ></textarea>
+        <p id="signers-count" class="hint">0 trusted Ed25519 signer entry(s) parsed.</p>
+      </section>
+
+      <section class="card">
+        <h2>Custom Self-Hosted Git Origins (Gitea / GitLab)</h2>
+        <p class="hint">
+          Grant optional HTTPS host permission for self-hosted Gitea or GitLab instances (e.g. <code>https://git.example.com</code>).
+        </p>
+        <div class="row">
+          <input
+            type="url"
+            id="opt-custom-host"
+            placeholder="https://git.example.com"
+            spellcheck="false"
+          />
+          <button type="button" id="btn-add-host" class="ghost">Grant &amp; Add</button>
+        </div>
+        <ul id="custom-hosts-list" class="host-list"></ul>
+      </section>
+
+      <div class="actions">
+        <button type="button" id="btn-save" class="primary">Save settings</button>
+        <span id="save-status" class="status-msg" role="status" aria-live="polite"></span>
+      </div>
+    </main>
+
+    <script src="lib/hashseal-verify.browser.js"></script>
+    <script src="options.js"></script>
+  </body>
+</html>
