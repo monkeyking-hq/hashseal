@@ -37,6 +37,9 @@ jobs:
             node verify/js/test/vectors.test.js
             node verify/js/test/tree-vectors.test.js
             node verify/js/test/signing.test.js
+            node extensions/browser/scripts/build.js
+            node extensions/browser/test/bundle-vectors.test.js
+            node extensions/browser/test/build-package.test.js
           else
             echo "node not installed on runner; skipping"
           fi

@@ -3,41 +3,79 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>HashSeal Check</title>
+    <title>HashSeal</title>
     <link rel="stylesheet" href="popup.css" />
   </head>
   <body>
     <header class="header">
       <img class="header__mark" src="icons/mark.svg" width="28" height="28" alt="" />
-      <div>
+      <div class="header__title">
         <h1>HashSeal</h1>
         <p class="tagline">Signed, Sealed, Delivered - I'm Yours.</p>
       </div>
+      <button type="button" id="btn-options" class="ghost small">Options</button>
     </header>
 
-    <section class="controls">
-      <label for="doc">Paste sealed Markdown</label>
-      <textarea
-        id="doc"
-        rows="12"
-        spellcheck="false"
-        placeholder="---&#10;hashseal: &quot;blake3:…&quot;&#10;---&#10;# Rules&#10;"
-      ></textarea>
-      <div class="row">
-        <button type="button" id="btn-check" class="primary">Check</button>
-        <button type="button" id="btn-clear" class="ghost">Clear</button>
-        <button type="button" id="btn-sample" class="ghost">Load sample</button>
-      </div>
-      <p class="hint">
-        Pure JS digest check (FULL canonical). Does not call a network or CLI.
-      </p>
-    </section>
+    <nav class="tabs" role="tablist" aria-label="HashSeal modes">
+      <button type="button" id="tab-page" class="tab active" role="tab" aria-selected="true">
+        This Page
+      </button>
+      <button type="button" id="tab-paste" class="tab" role="tab" aria-selected="false">
+        Paste Check
+      </button>
+    </nav>
 
-    <section id="summary" class="summary" hidden></section>
-    <section id="results" class="results" aria-live="polite"></section>
+    <main id="panel-page" class="panel" role="tabpanel">
+      <div class="row row--between">
+        <span id="page-subtitle" class="hint">Checking active tab…</span>
+        <button type="button" id="btn-recheck" class="ghost small">Re-check</button>
+      </div>
+      <section id="page-summary" class="summary" hidden></section>
+      <section id="page-results" class="results" aria-live="polite"></section>
+      <section id="selection-section" class="selection-section" hidden>
+        <p class="section-label">Last Context-Menu Selection</p>
+        <div id="selection-results" class="results"></div>
+      </section>
+    </main>
+
+    <main id="panel-paste" class="panel" role="tabpanel" hidden>
+      <section class="controls">
+        <label for="doc">Paste sealed Markdown</label>
+        <textarea
+          id="doc"
+          rows="10"
+          spellcheck="false"
+          placeholder="---&#10;hashseal: &quot;blake3:…&quot;&#10;---&#10;# Rules&#10;"
+        ></textarea>
+        <div class="row row--options">
+          <label class="inline-label" for="paste-unicode">Unicode</label>
+          <select id="paste-unicode">
+            <option value="fail">Fail</option>
+            <option value="warn">Warn</option>
+            <option value="off">Off</option>
+          </select>
+          <label class="inline-check">
+            <input type="checkbox" id="paste-require-sig" />
+            <span>Require sig</span>
+          </label>
+        </div>
+        <div class="row">
+          <button type="button" id="btn-check" class="primary">Check</button>
+          <button type="button" id="btn-clear" class="ghost">Clear</button>
+          <button type="button" id="btn-sample" class="ghost">Load sample</button>
+        </div>
+        <p class="hint">
+          Offline BLAKE3 + Unicode + Ed25519 SSHSIG verification. Zero network calls.
+        </p>
+      </section>
+
+      <section id="summary" class="summary" hidden></section>
+      <section id="results" class="results" aria-live="polite"></section>
+    </main>
 
     <footer>
-      <span>Copyright (c) 2026 MonkeyKing.dev</span>
+      <span>v0.7.1</span>
+      <a href="https://hashseal.ai" target="_blank" rel="noopener noreferrer">hashseal.ai</a>
     </footer>
 
     <script src="lib/hashseal-verify.browser.js"></script>

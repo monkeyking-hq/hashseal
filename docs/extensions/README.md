@@ -1,17 +1,19 @@
 ---
-hashseal: "blake3:8b7b7225683cdd1a4bcc8e535aae40e977aa3a830a405f9e3d7211be7d374980"
+hashseal: "blake3:f38a280481ba74473040391ba53ba7db9c9b19d004c7bffc38245e244b5fdde2"
 ---
 # HashSeal IDE / browser extensions
 
 | Path | Status |
 |------|--------|
 | [`extensions/vscode`](../../extensions/vscode) | DiagnosticsCollection, StatusBarItem, check-on-save, single-file `checkActiveFile` |
-| [`extensions/browser`](../../extensions/browser) | Chrome MV3 — paste Markdown, pure JS `instruct-v2` + Unicode check (`verify/js`) |
+| [`extensions/browser`](../../extensions/browser) | Chromium & Firefox MV3 — live GitHub/GitLab/Codeberg `.md` verification, context menu, Paste Check, `instruct-v2` + Unicode + Web Crypto Ed25519 `SSHSIG` |
 | [`extensions/zed`](../../extensions/zed) | Zed `tasks.json` (CLI shell-out) |
 | [`extensions/antigravity`](../../extensions/antigravity) | Agent host command map |
 
-Regenerate browser bundle after `verify/js` changes:
+Rebuild browser bundle, manifests, and store ZIPs after `verify/js` changes:
 
 ```bash
-node extensions/browser/scripts/bundle-from-verify-js.js
+node extensions/browser/scripts/build.js
+node extensions/browser/test/bundle-vectors.test.js
+node extensions/browser/test/build-package.test.js
 ```

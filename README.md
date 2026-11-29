@@ -83,7 +83,7 @@ hashseal check --diff origin/main --require-signature
 | Tier-1 Verify SDKs | [`verify/js`](verify/js), [`verify/python`](verify/python), [`verify/go`](verify/go) | Zero-dep in-process `instruct-v2` + Unicode + Ed25519 `SSHSIG` |
 | Test vectors | [`verify/vectors`](verify/vectors) | `instruct-v2.json` (19), `signing-v2.json` (5), `tree-v1.json` (12) |
 | CI & Git hooks | [`action/action.yml`](action/action.yml), [`.pre-commit-hooks.yaml`](.pre-commit-hooks.yaml) | PR/CI & pre-commit enforcement |
-| IDE / Browser | [`extensions/vscode`](extensions/vscode), [`extensions/browser`](extensions/browser) | Inline diagnostics + status bar; MV3 paste check |
+| IDE / Browser | [`extensions/vscode`](extensions/vscode), [`extensions/browser`](extensions/browser) | Inline diagnostics + status bar; Chromium & Firefox MV3 live + paste verify |
 | Agent skills | [`skills/`](skills) | Claude, Codex, Cursor, Grok, Kilo |
 | Build wrappers | [`plugins/npm`](plugins/npm), [`plugins/cargo`](plugins/cargo) | Thin CLI wrappers |
 
