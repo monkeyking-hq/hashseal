@@ -47,9 +47,9 @@ English
 | Asset | Dimensions | Status | Filename |
 |-------|-----------|--------|----------|
 | Store Icon [REQUIRED] | 128×128 PNG | ✅ Ready | `icons/icon128.png` |
-| Screenshot 1 [REQUIRED] | 1280×800 | ⬜ Capture before CWS upload | GitHub verified banner + popup |
-| Screenshot 2 [RECOMMENDED] | 1280×800 | ⬜ Capture before CWS upload | Tamper & Unicode smuggling detection |
-| Screenshot 3 [RECOMMENDED] | 1280×800 | ⬜ Capture before CWS upload | Options page (`allowed_signers` + custom hosts) |
+| Screenshot 1 [REQUIRED] | 1280×800 | ✅ Ready | `store-assets/screenshot-1-github-verified.png` |
+| Screenshot 2 [RECOMMENDED] | 1280×800 | ✅ Ready | `store-assets/screenshot-2-tamper-and-unicode.png` |
+| Screenshot 3 [RECOMMENDED] | 1280×800 | ✅ Ready | `store-assets/screenshot-3-options.png` |
 
 ## Permissions Justification
 

@@ -110,7 +110,7 @@ assert(
 );
 
 const version = chromeManifest.version;
-const forbidden = ["CHROMEWEBSTORE.md", "PUBLISHING.md", "README.md", "scripts/", "test/"];
+const forbidden = ["CHROMEWEBSTORE.md", "PUBLISHING.md", "README.md", "scripts/", "store-assets/", "test/"];
 
 for (const target of ["chrome", "firefox"]) {
   const zipPath = path.join(distDir, `hashseal-browser-${target}-${version}.zip`);
